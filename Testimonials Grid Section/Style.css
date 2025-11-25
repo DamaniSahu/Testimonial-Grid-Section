@@ -10,7 +10,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: hsl(214, 17%, 92%);
+    background-color: white;
     padding: 40px 20px;
 
 }
@@ -190,4 +190,5 @@ h4 {
     h4 {
         font-size: 1.2rem;
     }
+
 }
