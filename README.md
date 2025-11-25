@@ -7,12 +7,12 @@ It displays multiple testimonial cards with different background colors, images,
 
 ##📌 Features
 
-✅ Clean and modern UI
-✅ Fully responsive layout
-✅ Uses CSS Grid for structure
-✅ Multiple color-themed testimonial cards
-✅ Google Fonts integration
-✅ Smooth and consistent spacing & typographic scale
+-✅ Clean and modern UI
+-✅ Fully responsive layout
+-✅ Uses CSS Grid for structure
+-✅ Multiple color-themed testimonial cards
+-✅ Google Fonts integration
+-✅ Smooth and consistent spacing & typographic scale
 
 ---
 
